@@ -1,0 +1,181 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #1a1a1a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3a3a3a;
+  padding-bottom: 1rem;
+}
+
+h1 {
+  font-size: 1.8em;
+  margin: 0;
+}
+
+.file-input-label {
+  background-color: #646cff;
+  color: white;
+  padding: 0.6em 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.file-input-label:hover {
+  background-color: #535bf2;
+}
+
+#file-input {
+  display: none;
+}
+
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0;
+  min-height: 0; /* Prevents flexbox from overflowing */
+}
+
+.image-container {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+#main-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: none; /* Hide until an image is selected */
+}
+
+.image-info {
+  text-align: center;
+  color: #ccc;
+  min-height: 4em; /* Reserve space for info */
+}
+
+.image-info p {
+  margin: 0.25rem 0;
+}
+
+.navigation-controls {
+  margin-bottom: 1rem;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #3a3a3a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  margin: 0 0.5rem;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.footer {
+  border-top: 1px solid #3a3a3a;
+  padding-top: 1rem;
+}
+
+.thumbnail-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+  white-space: nowrap;
+}
+
+.thumbnail-container img {
+  height: 60px;
+  width: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  transition: border-color 0.25s;
+}
+
+.thumbnail-container img.active {
+  border-color: #646cff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.5em;
+  }
+
+  #app {
+    padding: 0.5rem;
+  }
+
+  .header, .footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.slideshow-controls {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.slideshow-controls input[type="number"] {
+  width: 50px;
+  padding: 0.5em;
+  background-color: #3a3a3a;
+  border: 1px solid #555;
+  color: white;
+  border-radius: 4px;
+}
