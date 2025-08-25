@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/typescript-image-viewer/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeScript Image Viewer</title>
+    <script type="module" crossorigin src="/typescript-image-viewer/assets/index-KT_n6CLw.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Image Viewer</h1>
+        <div class="file-input-container">
+          <label for="file-input" class="file-input-label">画像を選択</label>
+          <input type="file" id="file-input" multiple accept="image/*" />
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <div class="image-container">
+          <img id="main-image" src="" alt="Main image" />
+        </div>
+        <div class="image-info">
+          <p id="image-filename"></p>
+          <p id="image-datetime"></p>
+        </div>
+        <div class="navigation-controls">
+          <button id="prev-btn">&lt; Prev</button>
+          <button id="next-btn">Next &gt;</button>
+        </div>
+
+        <div class="slideshow-controls">
+          <button id="start-slideshow-btn">▶ Start Slideshow</button>
+          <button id="stop-slideshow-btn">■ Stop Slideshow</button>
+          <input type="number" id="slideshow-interval-input" value="3" min="1" />
+          <label for="slideshow-interval-input">秒間隔</label>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div id="thumbnail-container" class="thumbnail-container"></div>
+      </footer>
+    </div>
+  </body>
+</html>
